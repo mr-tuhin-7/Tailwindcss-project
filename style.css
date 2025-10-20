@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities; 
+
+@layer utilities {
+    .a {
+        @apply text-rose-500 hover:text-blue-600 transition-all hover:scale-105 ;
+    }
+    .p1 {
+        @apply text-green-500 text-2xl font-bold;
+    }
+    .p2 {
+        @apply text-gray-500 font-medium text-lg capitalize
+    }
+    .db {
+          @apply space-x-4 pt-4 
+    }
+    .btn {
+             @apply bg-red-500 text-white px-6 py-2 rounded-md hover:bg-red-600 transition-all
+    }
+   .tag {
+    @apply bg-slate-500 px-1 py-0.5 rounded-full text-white ;
+   }
+}
